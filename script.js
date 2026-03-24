@@ -13,7 +13,7 @@ for(let i = 1;i <= 100;i++){
         console.log(`${i} ${fizz}${buzz}`);
     } else if (i % 3 === 0) { //secondo if concatenato per controllare i multipli di 3
         console.log(`${i} ${fizz}`);
-    } else if (i % 5 === 0) { //terso if concatenato per controllare i multipli di 5
+    } else if (i % 5 === 0) { //terzo if concatenato per controllare i multipli di 5
         console.log(`${i} ${buzz}`);
     } else {
         console.log(i); //se nessuna delle condizioni precedenti viene rispettata stampa solo il numero
